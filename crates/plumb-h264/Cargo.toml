@@ -1,0 +1,9 @@
+[package]
+name = "plumb-h264"
+description = "h264, macroblock, transform, motion, reconstruction, entropy, slice, error_resilience, h264enc, h264cabac, h264dec"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-core = { path = "../plumb-core" }

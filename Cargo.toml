@@ -1,0 +1,59 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/aacraft",
+    "crates/framecodec",
+    "crates/framecore",
+    "crates/plumb-audiodec",
+    "crates/plumb-audioenc",
+    "crates/plumb-av1",
+    "crates/plumb-codec",
+    "crates/plumb-core",
+    "crates/plumb-dsp",
+    "crates/plumb-flac",
+    "crates/plumb-format",
+    "crates/plumb-gpu",
+    "crates/plumb-h264",
+    "crates/plumb-hevc",
+    "crates/plumb-mkv",
+    "crates/plumb-mp4",
+    "crates/plumb-ogg",
+    "crates/plumb-opus",
+    "crates/plumb-pipeline",
+    "crates/plumb-scale",
+    "crates/plumb-simd",
+    "crates/plumb-stream",
+    "crates/plumb-videodec",
+    "crates/plumb-wav",
+    "crates/plumb-y4m",
+    "crates/ropus",
+    "crates/soundloom",
+    "media-framework",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+repository = "https://github.com/washedbucket/Mediaplumber"
+
+[workspace.dependencies]
+libloading = { package = "dylink", path = "../Libs/crates/dylink", version = "0.1.0" }
+
+[profile.release]
+# No debug info, debug assertions or overflow checks: the release defaults.
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+[profile.release-fast]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

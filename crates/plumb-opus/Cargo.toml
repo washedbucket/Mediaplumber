@@ -1,0 +1,12 @@
+[package]
+name = "plumb-opus"
+description = "The opus part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+ropus = { path = "../ropus" }
+plumb-core = { path = "../plumb-core" }
+plumb-dsp = { path = "../plumb-dsp" }
+plumb-ogg = { path = "../plumb-ogg" }

@@ -1,0 +1,34 @@
+[package]
+name = "rust-media-framework"
+version = "0.1.0"
+edition = "2021"
+description = "A pure Rust multimedia processing framework"
+license = "BSD-3-Clause"
+
+[lib]
+name = "rust_media_framework"
+path = "src/lib.rs"
+
+[dependencies]
+plumb-core = { path = "../crates/plumb-core" }
+plumb-h264 = { path = "../crates/plumb-h264" }
+plumb-hevc = { path = "../crates/plumb-hevc" }
+plumb-mp4 = { path = "../crates/plumb-mp4" }
+plumb-mkv = { path = "../crates/plumb-mkv" }
+plumb-ogg = { path = "../crates/plumb-ogg" }
+plumb-wav = { path = "../crates/plumb-wav" }
+plumb-flac = { path = "../crates/plumb-flac" }
+plumb-y4m = { path = "../crates/plumb-y4m" }
+plumb-scale = { path = "../crates/plumb-scale" }
+plumb-dsp = { path = "../crates/plumb-dsp" }
+plumb-opus = { path = "../crates/plumb-opus" }
+plumb-av1 = { path = "../crates/plumb-av1" }
+oximedia-codec = { package = "framecodec", path = "../crates/framecodec", default-features = false, features = ["vp8"] }
+plumb-videodec = { path = "../crates/plumb-videodec" }
+plumb-stream = { path = "../crates/plumb-stream" }
+plumb-audiodec = { path = "../crates/plumb-audiodec" }
+plumb-audioenc = { path = "../crates/plumb-audioenc" }
+plumb-codec = { path = "../crates/plumb-codec" }
+plumb-format = { path = "../crates/plumb-format" }
+plumb-pipeline = { path = "../crates/plumb-pipeline" }
+image = { package = "rasterkit", path = "../../Libs/crates/rasterkit" }

@@ -1,0 +1,18 @@
+[package]
+name = "framecodec"
+version = "0.2.0"
+edition = "2024"
+license = "BSD-3-Clause AND Apache-2.0"
+description = "Cascade's own video decoders behind one trait: VP8 and VP9, written from their specifications."
+
+[lib]
+name = "oximedia_codec"
+
+[features]
+default = ["vp8", "vp9"]
+vp8 = []
+vp9 = []
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }
+oximedia-core = { package = "framecore", path = "../framecore" }

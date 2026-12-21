@@ -1,0 +1,20 @@
+[package]
+name = "plumb-videodec"
+description = "The videodec part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+oximedia-codec = { package = "framecodec", path = "../framecodec", default-features = false, features = ["vp8", "vp9"] }
+oximedia-core = { package = "framecore", path = "../framecore" }
+plumb-av1 = { path = "../plumb-av1" }
+plumb-core = { path = "../plumb-core" }
+plumb-h264 = { path = "../plumb-h264" }
+plumb-hevc = { path = "../plumb-hevc" }
+plumb-mkv = { path = "../plumb-mkv" }
+plumb-mp4 = { path = "../plumb-mp4" }
+image = { package = "rasterkit", path = "../../../Libs/crates/rasterkit" }
+
+[target.'cfg(any(windows, target_os = "linux", target_os = "freebsd"))'.dependencies]
+libloading = { workspace = true }

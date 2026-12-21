@@ -1,0 +1,11 @@
+[package]
+name = "plumb-hevc"
+description = "The hevc part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }
+plumb-core = { path = "../plumb-core" }
+plumb-h264 = { path = "../plumb-h264" }

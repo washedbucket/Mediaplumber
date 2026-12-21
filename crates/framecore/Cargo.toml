@@ -1,0 +1,11 @@
+[package]
+name = "framecore"
+version = "0.2.0"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own core media types: codec ids, media kinds, pixel and sample formats, rationals."
+
+[lib]
+name = "oximedia_core"
+
+[dependencies]

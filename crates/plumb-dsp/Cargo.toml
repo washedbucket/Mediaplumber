@@ -1,0 +1,6 @@
+[package]
+name = "plumb-dsp"
+description = "The dsp part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"

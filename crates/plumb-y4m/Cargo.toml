@@ -1,0 +1,10 @@
+[package]
+name = "plumb-y4m"
+description = "The y4m part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-core = { path = "../plumb-core" }
+plumb-scale = { path = "../plumb-scale" }

@@ -1,0 +1,20 @@
+[package]
+name = "plumb-audioenc"
+description = "The audioenc part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+symphonia = { package = "soundloom", path = "../soundloom" }
+oxideav-aac = { package = "aacraft", path = "../aacraft" }
+plumb-core = { path = "../plumb-core" }
+plumb-dsp = { path = "../plumb-dsp" }
+plumb-flac = { path = "../plumb-flac" }
+plumb-mp4 = { path = "../plumb-mp4" }
+plumb-ogg = { path = "../plumb-ogg" }
+plumb-opus = { path = "../plumb-opus" }
+plumb-wav = { path = "../plumb-wav" }
+
+[dev-dependencies]
+plumb-audiodec = { path = "../plumb-audiodec" }

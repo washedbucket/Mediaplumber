@@ -1,0 +1,13 @@
+[package]
+name = "ropus"
+version = "0.1.0"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own Opus codec, written from RFC 6716."
+
+[lib]
+name = "ropus"
+path = "src/lib.rs"
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }

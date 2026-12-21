@@ -1,0 +1,19 @@
+[package]
+name = "plumb-stream"
+description = "The stream part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+symphonia = { package = "soundloom", path = "../soundloom", features = ["all"] }
+oximedia-codec = { package = "framecodec", path = "../framecodec", default-features = false, features = ["vp8", "vp9"] }
+oximedia-core = { package = "framecore", path = "../framecore" }
+plumb-av1 = { path = "../plumb-av1" }
+plumb-core = { path = "../plumb-core" }
+plumb-h264 = { path = "../plumb-h264" }
+plumb-hevc = { path = "../plumb-hevc" }
+plumb-mkv = { path = "../plumb-mkv" }
+plumb-mp4 = { path = "../plumb-mp4" }
+plumb-opus = { path = "../plumb-opus" }
+plumb-videodec = { path = "../plumb-videodec" }

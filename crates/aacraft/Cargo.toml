@@ -1,0 +1,12 @@
+[package]
+name = "aacraft"
+version = "0.1.7"
+edition = "2024"
+license = "BSD-3-Clause AND MIT"
+description = "Cascade's own AAC-LC encoder producing ADTS streams, replacing the oxideav-aac encoder API the media framework uses."
+
+[lib]
+name = "oxideav_aac"
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }

@@ -1,0 +1,12 @@
+[package]
+name = "plumb-codec"
+description = "The codec and video and audio part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-core = { path = "../plumb-core" }
+plumb-h264 = { path = "../plumb-h264" }
+plumb-scale = { path = "../plumb-scale" }
+plumb-videodec = { path = "../plumb-videodec" }

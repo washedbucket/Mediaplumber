@@ -1,0 +1,17 @@
+[package]
+name = "plumb-audiodec"
+description = "The audiodec part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+symphonia = { package = "soundloom", path = "../soundloom", features = ["all"] }
+plumb-core = { path = "../plumb-core" }
+plumb-flac = { path = "../plumb-flac" }
+plumb-mkv = { path = "../plumb-mkv" }
+plumb-ogg = { path = "../plumb-ogg" }
+plumb-opus = { path = "../plumb-opus" }
+
+[dev-dependencies]
+plumb-wav = { path = "../plumb-wav" }

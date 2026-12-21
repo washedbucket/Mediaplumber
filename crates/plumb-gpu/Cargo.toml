@@ -1,0 +1,11 @@
+[package]
+name = "plumb-gpu"
+description = "Video stages as compute shaders on gpucompute: scaling, colour conversion, inverse transform, motion search"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license-file = "../../LICENSE.md"
+
+[dependencies]
+gpucompute = { path = "../../../Libs/crates/gpucompute" }

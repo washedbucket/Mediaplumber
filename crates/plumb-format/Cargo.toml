@@ -1,0 +1,15 @@
+[package]
+name = "plumb-format"
+description = "The format part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-core = { path = "../plumb-core" }
+plumb-mkv = { path = "../plumb-mkv" }
+plumb-ogg = { path = "../plumb-ogg" }
+plumb-av1 = { path = "../plumb-av1" }
+plumb-y4m = { path = "../plumb-y4m" }
+plumb-mp4 = { path = "../plumb-mp4" }
+plumb-h264 = { path = "../plumb-h264" }

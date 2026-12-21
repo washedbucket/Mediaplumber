@@ -1,0 +1,15 @@
+[package]
+name = "plumb-pipeline"
+description = "The pipeline part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-codec = { path = "../plumb-codec" }
+plumb-core = { path = "../plumb-core" }
+plumb-format = { path = "../plumb-format" }
+plumb-wav = { path = "../plumb-wav" }
+
+[dev-dependencies]
+plumb-h264 = { path = "../plumb-h264" }

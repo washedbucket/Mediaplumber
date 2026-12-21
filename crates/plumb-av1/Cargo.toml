@@ -1,0 +1,16 @@
+[package]
+name = "plumb-av1"
+description = "The av1 part of media-framework, split out so it builds on its own"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }
+plumb-core = { path = "../plumb-core" }
+plumb-mkv = { path = "../plumb-mkv" }
+plumb-opus = { path = "../plumb-opus" }
+plumb-scale = { path = "../plumb-scale" }
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+plumb-gpu = { path = "../plumb-gpu" }

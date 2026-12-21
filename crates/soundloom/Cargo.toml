@@ -1,0 +1,35 @@
+[package]
+name = "soundloom"
+version = "0.6.0"
+edition = "2024"
+license = "BSD-3-Clause AND MIT"
+description = "Cascade's own audio demuxing and decoding with Symphonia's API: WAV, AIFF and FLAC."
+
+[lib]
+name = "symphonia"
+
+[features]
+default = ["wav", "flac", "pcm", "adpcm"]
+all = ["all-codecs", "all-formats"]
+all-codecs = ["aac", "adpcm", "alac", "flac", "mp1", "mp2", "mp3", "pcm", "vorbis"]
+all-formats = ["aiff", "caf", "isomp4", "mkv", "ogg", "wav"]
+aac = []
+adpcm = []
+aiff = []
+alac = []
+caf = []
+flac = []
+isomp4 = []
+mkv = []
+mp1 = []
+mp2 = []
+mp3 = []
+ogg = []
+pcm = []
+vorbis = []
+wav = []
+opt-simd = []
+
+[dependencies]
+plumb-simd = { path = "../plumb-simd" }
+ropus = { path = "../ropus" }
